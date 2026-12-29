@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_scim_endpoint,scim.endpoint,model_scim_endpoint,base.group_system,1,1,1,1
+access_scim_group,scim.group,model_scim_group,base.group_system,1,1,1,1
+access_scim_token_wizard,scim.token.wizard,model_scim_token_wizard,base.group_system,1,1,1,1
