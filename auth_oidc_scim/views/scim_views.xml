@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="scim_endpoint_form" model="ir.ui.view">
+        <field name="name">scim.endpoint.form</field>
+        <field name="model">scim.endpoint</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_generate_token" type="object" class="btn-primary"
+                            string="Generate new token"
+                            confirm="A new token invalidates the previous one. Continue?"/>
+                    <button name="action_resync" type="object" string="Re-apply group rights"/>
+                </header>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" invisible="active"/>
+                    <group>
+                        <group>
+                            <field name="active" invisible="1"/>
+                            <field name="name"/>
+                            <field name="provider_id"/>
+                            <field name="oauth_uid_source"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="base_url" widget="CopyClipboardChar"/>
+                        </group>
+                        <group>
+                            <field name="default_user_type"/>
+                            <field name="link_existing_users"/>
+                            <field name="auto_map_groups"/>
+                            <field name="allow_admin_groups"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="scim_endpoint_list" model="ir.ui.view">
+        <field name="name">scim.endpoint.list</field>
+        <field name="model">scim.endpoint</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="provider_id"/>
+                <field name="base_url"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="scim_group_list" model="ir.ui.view">
+        <field name="name">scim.group.list</field>
+        <field name="model">scim.group</field>
+        <field name="arch" type="xml">
+            <list create="false">
+                <field name="display_name_scim"/>
+                <field name="endpoint_id"/>
+                <field name="odoo_group_ids" widget="many2many_tags"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="scim_group_form" model="ir.ui.view">
+        <field name="name">scim.group.form</field>
+        <field name="model">scim.group</field>
+        <field name="arch" type="xml">
+            <form create="false">
+                <sheet>
+                    <group>
+                        <field name="display_name_scim" readonly="1"/>
+                        <field name="endpoint_id" readonly="1"/>
+                        <field name="external_id" readonly="1"/>
+                        <field name="odoo_group_ids" widget="many2many_tags"/>
+                    </group>
+                    <separator string="Members (managed by the IdP)"/>
+                    <field name="user_ids" readonly="1">
+                        <list>
+                            <field name="name"/>
+                            <field name="login"/>
+                            <field name="active"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="scim_token_wizard_form" model="ir.ui.view">
+        <field name="name">scim.token.wizard.form</field>
+        <field name="model">scim.token.wizard</field>
+        <field name="arch" type="xml">
+            <form string="SCIM Token">
+                <p>Copy the token into your IdP now. It is not shown again.</p>
+                <field name="token" widget="CopyClipboardChar"/>
+                <footer>
+                    <button string="Close" special="cancel" class="btn-primary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="scim_endpoint_action" model="ir.actions.act_window">
+        <field name="name">SCIM Endpoints</field>
+        <field name="res_model">scim.endpoint</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="scim_group_action" model="ir.actions.act_window">
+        <field name="name">SCIM Groups</field>
+        <field name="res_model">scim.group</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_scim_endpoint" parent="base.menu_users"
+              action="scim_endpoint_action" sequence="80" groups="base.group_system"/>
+    <menuitem id="menu_scim_group" parent="base.menu_users"
+              action="scim_group_action" sequence="81" groups="base.group_system"/>
+</odoo>

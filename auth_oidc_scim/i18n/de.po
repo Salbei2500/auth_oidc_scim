@@ -1,0 +1,167 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* auth_oidc_scim
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 17:57+0000\n"
+"PO-Revision-Date: 2026-12-29 17:57+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: auth_oidc_scim
+#: model:ir.model.constraint,message:auth_oidc_scim.constraint_scim_group_name_uniq
+msgid "A SCIM group with this externalId already exists."
+msgstr "Eine SCIM-Gruppe mit dieser externalId existiert bereits."
+
+#. module: auth_oidc_scim
+#: model_terms:ir.ui.view,arch_db:auth_oidc_scim.scim_endpoint_form
+msgid "A new token invalidates the previous one. Continue?"
+msgstr "Ein neues Token macht das bisherige ungültig. Fortfahren?"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__active
+msgid "Active"
+msgstr "Aktiv"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__allow_admin_groups
+msgid "Allow administrator rights"
+msgstr "Administratorrechte erlauben"
+
+#. module: auth_oidc_scim
+#: model_terms:ir.ui.view,arch_db:auth_oidc_scim.scim_endpoint_form
+msgid "Archived"
+msgstr "Archiviert"
+
+#. module: auth_oidc_scim
+#: model_terms:ir.ui.view,arch_db:auth_oidc_scim.scim_token_wizard_form
+msgid "Close"
+msgstr "Schließen"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__company_id
+msgid "Company"
+msgstr "Unternehmen"
+
+#. module: auth_oidc_scim
+#: model_terms:ir.ui.view,arch_db:auth_oidc_scim.scim_token_wizard_form
+msgid "Copy the token into your IdP now. It is not shown again."
+msgstr ""
+"Kopieren Sie das Token jetzt in Ihren IdP. Es wird nicht erneut angezeigt."
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__default_user_type
+msgid "Default User Type"
+msgstr "Standard-Benutzertyp"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_group__external_id
+msgid "External ID"
+msgstr "Externe ID"
+
+#. module: auth_oidc_scim
+#: model_terms:ir.ui.view,arch_db:auth_oidc_scim.scim_endpoint_form
+msgid "Generate new token"
+msgstr "Neues Token erzeugen"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_group__odoo_group_ids
+msgid "Grants Odoo groups"
+msgstr "Vergibt Odoo-Gruppen"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields.selection,name:auth_oidc_scim.selection__scim_endpoint__default_user_type__internal
+msgid "Internal User"
+msgstr "Interner Benutzer"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__link_existing_users
+msgid "Link Existing Users"
+msgstr "Bestehende Benutzer verknüpfen"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__auto_map_groups
+msgid "Map groups by name"
+msgstr "Gruppen nach Namen zuordnen"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_group__user_ids
+msgid "Members"
+msgstr "Mitglieder"
+
+#. module: auth_oidc_scim
+#: model_terms:ir.ui.view,arch_db:auth_oidc_scim.scim_group_form
+msgid "Members (managed by the IdP)"
+msgstr "Mitglieder (vom IdP verwaltet)"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__name
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_group__display_name_scim
+msgid "Name"
+msgstr "Name"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__oauth_uid_source
+msgid "OIDC subject is taken from"
+msgstr "OIDC-Subject stammt aus"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__provider_id
+msgid "OpenID Connect Provider"
+msgstr "OpenID-Connect-Provider"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields.selection,name:auth_oidc_scim.selection__scim_endpoint__default_user_type__portal
+msgid "Portal User"
+msgstr "Portalbenutzer"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields.selection,name:auth_oidc_scim.selection__scim_endpoint__oauth_uid_source__email
+msgid "Primary email"
+msgstr "Primäre E-Mail"
+
+#. module: auth_oidc_scim
+#: model_terms:ir.ui.view,arch_db:auth_oidc_scim.scim_endpoint_form
+msgid "Re-apply group rights"
+msgstr "Gruppenrechte neu anwenden"
+
+#. module: auth_oidc_scim
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_scim_endpoint__base_url
+msgid "SCIM Base URL"
+msgstr "SCIM-Basis-URL"
+
+#. module: auth_oidc_scim
+#: model:ir.model,name:auth_oidc_scim.model_scim_endpoint
+msgid "SCIM Endpoint"
+msgstr "SCIM-Endpunkt"
+
+#. module: auth_oidc_scim
+#: model:ir.actions.act_window,name:auth_oidc_scim.scim_endpoint_action
+#: model:ir.ui.menu,name:auth_oidc_scim.menu_scim_endpoint
+msgid "SCIM Endpoints"
+msgstr "SCIM-Endpunkte"
+
+#. module: auth_oidc_scim
+#: model:ir.model,name:auth_oidc_scim.model_scim_group
+msgid "SCIM Group"
+msgstr "SCIM-Gruppe"
+
+#. module: auth_oidc_scim
+#: model:ir.actions.act_window,name:auth_oidc_scim.scim_group_action
+#: model:ir.model.fields,field_description:auth_oidc_scim.field_res_users__scim_group_ids
+#: model:ir.ui.menu,name:auth_oidc_scim.menu_scim_group
+msgid "SCIM Groups"
+msgstr "SCIM-Gruppen"
+
+#. module: auth_oidc_scim
+#: model:ir.model,name:auth_oidc_scim.model_scim_token_wizard
+#: model_terms:ir.ui.view,arch_db:auth_oidc_scim.scim_token_wizard_form
+msgid "SCIM Token"
+msgstr "SCIM-Token"
